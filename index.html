@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KO9MA LAB · 명함 QR & 포트폴리오 템플릿</title>
+  <meta name="description" content="AI 스킬 5단계로 완성한 GitHub Pages 기반 모바일 퍼스트 명함 QR 포트폴리오 템플릿" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KO9MA LAB · 명함 QR & 포트폴리오" />
+  <meta property="og:description" content="연락처 바로 저장(.vcf)과 대표 프로젝트를 한 화면에 담은 1페이지 포트폴리오" />
+  <meta property="og:url" content="https://ko9ma7.github.io/qr-card-template/" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #2456A6;
+      --accent-hover: #1D4ED8;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      padding: 24px 16px 56px;
+    }
+    .container {
+      max-width: 480px; margin: 0 auto;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 24px; padding: 32px 24px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    }
+    .badge {
+      display: inline-block; padding: 5px 12px; border-radius: 999px;
+      background: #EFF6FF; color: var(--accent); font-size: 12px; font-weight: 800;
+      letter-spacing: 0.04em; margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .role { font-size: 15px; color: var(--muted); margin-bottom: 22px; word-break: keep-all; }
+    .btn-primary {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      width: 100%; padding: 14px 18px; border: none; border-radius: 12px;
+      background: var(--accent); color: #FFFFFF; font-size: 15px; font-weight: 700;
+      cursor: pointer; transition: background 0.15s ease; text-decoration: none;
+    }
+    .btn-primary:hover, .btn-primary:focus-visible { background: var(--accent-hover); outline: 2px solid #93C5FD; outline-offset: 2px; }
+    .section-title {
+      font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase;
+      letter-spacing: 0.06em; margin: 28px 0 12px;
+    }
+    .card-list { display: flex; flex-direction: column; gap: 10px; }
+    .card {
+      display: block; text-decoration: none; color: inherit;
+      background: #F8FAFC; border: 1px solid var(--border); border-radius: 14px;
+      padding: 15px 16px; transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card:hover, .card:focus-visible { border-color: var(--accent); transform: translateY(-1px); outline: none; }
+    .card strong { display: block; font-size: 15px; font-weight: 700; margin-bottom: 4px; color: var(--ink); }
+    .card span { display: block; font-size: 13px; color: var(--muted); }
+    .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 24px; }
+    .link-btn {
+      display: block; text-align: center; padding: 11px 8px;
+      border: 1px solid var(--border); border-radius: 10px;
+      text-decoration: none; color: var(--ink); font-size: 13px; font-weight: 700;
+      background: #FFFFFF;
+    }
+    .link-btn:hover, .link-btn:focus-visible { border-color: var(--accent); color: var(--accent); }
+    footer {
+      margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--border);
+      text-align: center; font-size: 12px; color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">PORTFOLIO · QR CARD</span>
+    <h1>KO9MA LAB</h1>
+    <p class="role">AI · 자동화 · 설계 도구를 결합해 실무 생산성을 높이는 웹과 워크플로우를 만듭니다.</p>
+
+    <button id="saveVcfBtn" class="btn-primary" type="button">
+      연락처 바로 저장 (.vcf)
+    </button>
+
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="card-list">
+      <a class="card" href="https://blog.naver.com/ko9ma7" target="_blank" rel="noopener noreferrer">
+        <strong>01. AI 실전 자동화 &amp; 바이브코딩 랩</strong>
+        <span>Claude Code · Cursor · Agent Skills 실무 실험 아카이브</span>
+      </a>
+      <a class="card" href="https://github.com/ko9ma7/qr-card-template" target="_blank" rel="noopener noreferrer">
+        <strong>02. 5단계 GitHub Pages 명함 QR 템플릿</strong>
+        <span>HTML · CSS · vCard · GitHub Actions 자동 배포 구조</span>
+      </a>
+    </div>
+
+    <h2 class="section-title">Connect</h2>
+    <div class="links">
+      <a class="link-btn" href="https://blog.naver.com/ko9ma7" target="_blank" rel="noopener noreferrer">Blog</a>
+      <a class="link-btn" href="https://github.com/ko9ma7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="link-btn" href="mailto:ko9ma7@naver.com">Email</a>
+    </div>
+
+    <footer>
+      Built with 5-Step AI Web Skills · Hosted on GitHub Pages
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('saveVcfBtn').addEventListener('click', function () {
+      const vcf = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:KO9MA LAB',
+        'TITLE:AI & Automation Creator',
+        'EMAIL;TYPE=INTERNET:ko9ma7@naver.com',
+        'URL:https://ko9ma7.github.io/qr-card-template/',
+        'END:VCARD'
+      ].join('\r\n');
+      const blob = new Blob([vcf], { type: 'text/vcard;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'KO9MA_LAB.vcf';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  </script>
+</body>
+</html>
